@@ -1,0 +1,5 @@
+{
+  "name": "Copa Baixada Fluminense",
+  "description": "An interactive application for athletes, fans, and teams to follow the Copa Baixada Fluminense in real-time. Features include live scores, standings, voting, media galleries, and a community chat.",
+  "requestFramePermissions": []
+}
